@@ -1,0 +1,1056 @@
+# SpeedRunnersArabic: key<TAB>Arabic  (
+ = new line). A copy of this file next to the DLL overrides the built-in one.
+TutorialStrings/TutorialStartBanner	بما أنها أول مرة تلعب فيها، لنبدأ بجولة تجريبية هادئة حول المدينة.\nخذ وقتك للتعود على أزرار التحكم.\nبعد إكمال لفة حول المرحلة، يمكننا تجربة مباراة ضد خصوم يتحكم بهم الكمبيوتر.
+TutorialStrings/TutorialJumpInstruction	اقفز!
+TutorialStrings/TutorialStartBannerInstruction	ابدأ
+TutorialStrings/TutorialSlideInstruction	(أثناء الركض) انزلق
+TutorialStrings/TutorialItemInstruction	استخدم الأدوات
+TutorialStrings/TutorialGrappleHookInstruction	تعلّق بالأسقف\nالزرقاء (استمر بالضغط)
+TutorialStrings/TutorialBoostInstruction	تسارع
+TutorialStrings/TutorialSectionCompleted	اكتمل القسم!
+TutorialStrings/MechanicTutorialCompleted	اكتمل الدرس التعليمي!
+TutorialStrings/BuildingSpeedSection1	لنحاول الآن تحويل السرعة العمودية إلى سرعة أفقية!\n\nاستخدم السقف الأول لزيادة سرعة سقوطك،\nثم تعلّق بالسقف الثاني وأنت تنزل لتكسر الزجاج أمامك.
+TutorialStrings/BuildingSpeedSection2	طريقة أخرى لاكتساب سرعة السقوط وتحويلها إلى\nسرعة أفقية هي استخدام المنحدرات.\n\nجرّب القفز المزدوج نحو المنحدر في السقف، ثم الهبوط على منحدر الأرض.
+TutorialStrings/BuildingSpeedSection3	يمكنك أيضًا بناء السرعة بالقفز لحظة وصول أرجحة الخطاف إلى زاوية 90°.\nتعلّق بالسقف، ثم اقفز وأنت تصعد بشكل متكرر لتصل إلى نهاية المستوى دون لمس الأشواك.
+TutorialStrings/BuildingSpeedSection4	في هذا القسم ستتعلم الكبح بالتسارع.\nتتيح لك هذه التقنية التوقف في الهواء فورًا تقريبًا\nحتى لو كنت مسرعًا جدًا.
+TutorialStrings/MaintainingSpeedSection1	أحيانًا لا يكفي الركض وحده للحفاظ على كامل اندفاعك...
+TutorialStrings/MaintainingSpeedSection2	تقنية رائعة أخرى للحفاظ على\nاندفاعك وتقليل الاحتكاك هي التزلج على المنحدر.
+TutorialStrings/MaintainingSpeedSection3	حاول الوصول إلى الجهة الأخرى بالتزلج على المنحدر.\nإذا نفذتها بشكل صحيح، ستتمكن من القفز المزدوج إلى منصة الهدف.\nتأكد من ترك زر الانزلاق لتتمكن من القفز المزدوج.
+TutorialStrings/SwitchingDirectionsSection1	في هذا القسم ستتعلم كيف تدفع نفسك بقفزة الخطاف في الاتجاه المعاكس!\n\nتعلّق بالسقف أولًا، واترك الزر بمجرد أن يثبت الخطاف.\nثم اضغط القفز والاتجاه المعاكس معًا بسرعة.\n\nسيعيد ذلك توجيه سرعة الأرجحة عكس الاتجاه الذي تواجهه.
+TutorialStrings/ClimbingWallsSection1	في هذا القسم ستتعلم أنك لا تحتاج بالضرورة إلى جدارين للتسلق للأعلى...
+TutorialStrings/ClimbingWallsSection2	في هذا القسم ستتعلم كيف تلغي كامل اندفاعك أثناء الانزلاق على جدار.
+TutorialStrings/ClimbingWallsSection3	في هذا القسم ستتعلم دفعة تسلق الجدار.\nعندما تنهي تسلق جدار ستكسب قليلًا من السرعة\nيمكنك الحفاظ عليها إذا قفزت قفزة قصيرة بعد لمس الأرض.
+TutorialStrings/BuildingSpeedSection0	مرحبًا بك في الدروس المتقدمة! سنعلّمك كيف تصبح سريعًا.
+TutorialStrings/CratesAndBombs1	يمكن أيضًا استخدام الأدوات بطرق ذكية غير غرضها الأساسي.
+TutorialStrings/CratesAndBombs2	مثلًا، يمكن لصق الصناديق والقنابل على الجدران إذا كنت قريبًا بما يكفي من سطحها.
+TutorialStrings/CratesAndBombs3	جرّب القفز إلى جدار، واستخدام إحدى هذه الأدوات وأنت على الجدار.
+TutorialStrings/GoldenHook1	يمكنك تفادي الخطاف الذهبي وأنت تنزلق أو وأنت على الجدار!
+TutorialStrings/GoldenHook2	حاول تفاديه مرة بالانزلاق ومرة وأنت على الجدار.
+TutorialStrings/FreezeRay1	يمكنك كسر الجليد أسرع بالضغط المتكرر على أي زر.
+TutorialStrings/FreezeRay2	اضغط بأسرع ما يمكن لتتحرر من الجليد بسرعة!
+TutorialStrings/Rocket1	الصواريخ تُسقط المتسابقين الآخرين\nفتسبقهم وهم على الأرض.
+TutorialStrings/Rocket2	لكن...\nهناك استخدام سري آخر للصواريخ...\nماذا لو فجّرت نفسك بها؟؟
+TutorialStrings/Rocket3	أثناء الضغط على زر الاستفزاز في الهواء، اضغط زر الأداة ضغطة خفيفة.\n\nسينفجر الصاروخ بين يديك ويقذفك قطريًا للأمام. كأنها قفزة ثالثة في الهواء!
+TutorialStrings/FreezeRay3	يمكن تفادي شعاع التجميد بالانزلاق قبل أن يصلك.
+TutorialStrings/FreezeRay4	حاول تفادي الشعاع عند إطلاقه لتصل إلى نهاية المرحلة.
+TutorialStrings/FireBall1	يمكن استخدام الكرات النارية لتدمير العوائق وإسقاط المتسابقين الآخرين.
+TutorialStrings/FireBall4	يمكنها اختراق الجدران...
+TutorialStrings/FireBall5	يمكنك تجربة ذلك بنفسك باستخدام الكرات النارية قرب جدار رقيق.\n\nإذا نفذتها بشكل صحيح، ستنتقل الكرة النارية عبر الجدار.
+TutorialStrings/FireBall6	حاول تدمير الصناديق خلف الجدار!
+TutorialStrings/MaintainingSpeedSection2Goal1	نفّذ تزلجًا على منحدر
+TutorialStrings/SwitchingDirectionsSection1Goal1	نفّذ خطافًا عكسيًا
+TutorialStrings/CratesAndBombsGoal1	ألصق الأدوات على الجدران
+TutorialStrings/GoldenHookGoal1	تفادَ الخطاف الذهبي بالانزلاق
+TutorialStrings/GoldenHookGoal2	تفادَ الخطاف الذهبي وأنت على الجدار
+TutorialStrings/Shockwave1	تنطلق الموجة الصادمة دائمًا في الاتجاه الذي تتحرك فيه حاليًا.\n\nيمكنك إطلاقها أبعد من المعتاد بالضغط المستمر على الزر أثناء الركض
+TutorialStrings/Shockwave2	اضغط الزر باستمرار، ثم اتركه لحظة وصولك إلى الجدار.\nإذا نفذتها بشكل صحيح، ستصل إلى الصناديق.
+TutorialStrings/BuildingSpeedSection0.5	أكفأ طريقة لاكتساب السرعة في هذه المدينة هي\nتحويل اندفاع سقوطك\nإلى حركة للأمام.
+TutorialStrings/BuildingSpeedSection0.6	إذن...\nلتكون سريعًا أفقيًا، عليك أولًا أن تكون سريعًا عموديًا\nعليك أن تسقط بسرعة كبيرة!
+TutorialStrings/BuildingSpeedSection2.2	حاول كسر الزجاج مجددًا! هذه المرة باستخدام المنحدرات لزيادة سرعتك.
+TutorialStrings/BuildingSpeedSection2.1	إذا نفذتها بشكل صحيح، سيتحول معظم سرعة سقوطك إلى سرعة ركض.\nويمكنك تحسين هذه الحركة بالهبوط على منحدر الأرض وأنت تنزلق.
+TutorialStrings/BuildingSpeedSection4.1	استخدم التسارع دون الضغط على أي اتجاه آخر في الهواء\nسيلغي ذلك كامل اندفاعك ويجعلك تسقط للأسفل بسرعة.\n\nاستخدم هذه التقنية للنزول في الحفرة دون أن تصيبك الأشواك.
+TutorialStrings/ClimbingWallsSection1.1	أثناء الانزلاق على جدار، اضغط الاتجاه نحو الجدار.\nثم اضغط زر الخطاف، ثم القفز.\n\nإذا نفذتها بشكل صحيح، ستنزلق للأعلى بسرعة كبيرة.
+TutorialStrings/ClimbingWallsSection2.1	أثناء الانزلاق على الجدار، اضغط زر الخطاف مع الضغط على الاتجاه نحو الجدار.\nإذا نفذتها بشكل صحيح، ستتوقف تمامًا.\n\nاصمد حتى ينتهي الوقت دون لمس الأشواك.
+TutorialStrings/ClimbingWallsSection3.1	صل إلى نهاية المستوى قبل انتهاء الوقت.
+TutorialStrings/MaintainingSpeedSection1.1	لنجرّب تقنية للحفاظ على السرعة الأفقية اسمها القفز الفوري!
+TutorialStrings/MaintainingSpeedSection1.2	أولًا، اضغط زر القفز لقفزة صغيرة.\nثم اضغط زر الانزلاق باستمرار وأنت في الهواء.\nأخيرًا، مع استمرار الانزلاق، اضغط القفز باستمرار أيضًا.\n\nسيمنع ذلك متسابقك من القفز المزدوج، وبدلًا من ذلك سيقفز فور لمسه الأرض.
+TutorialStrings/MaintainingSpeedSection1.3	تكرار ذلك يحافظ على سرعة أكبر بكثير من الركض العادي.\nافعل ذلك كلما وجدت نفسك تركض بسرعة كبيرة على سطح مستوٍ طويل.\n\nحاول الوصول إلى نهاية المستوى بهذه التقنية دون أن تصيبك الكرة.
+TutorialStrings/MaintainingSpeedSection2.2	نفّذ 3 تزلجات على المنحدر لإكمال القسم.
+TutorialStrings/MaintainingSpeedSection2.1	لتنفيذها، اقفز قبل دخول منحدر صاعد. سيجعلك ذلك تنساب على سطحه وأنت ما زلت تقفز.\n\nإذا نفذتها بشكل صحيح، سترى ومضة ساطعة عند هبوطك على المنحدر.\n\nسيحافظ ذلك على الكثير من سرعتك السابقة، خصوصًا إذا انزلقت قبل انتهاء قفزتك مباشرة.
+TutorialStrings/SwitchingDirectionsSection1.1	نفّذ الخطاف العكسي 3 مرات لإكمال القسم.
+TutorialStrings/TutorialWallJumpInstruction	قفزة الجدار\n(اضغط الاتجاه المعاكس للجدار)
+TutorialStrings/ReachFinish	صل إلى عمود النهاية
+TutorialStrings/ClimbingWalls2Goal	اصمد حتى ينتهي المؤقت
+TutorialStrings/CrateDestroy	دمّر الصناديق خلف الجدار
+TutorialStrings/FreezeButtonMash	اضغط بسرعة لتتحرر من مكعب الجليد
+TutorialStrings/SuddenDeathPrompt	بعد سقوط أول لاعب أو انتهاء وقت الجولة، تبدأ حدود الشاشة بالانكماش. يسمى هذا الموت المفاجئ.\nحاول البقاء داخل الحدود وأنت تركض!
+TutorialStrings/StartTutorialRacePrompt	لنختبر سرعتك الآن في مباراة حقيقية!
+TutorialStrings/JumpPrompt	اقفز!
+TutorialStrings/SlidePrompt	(أثناء الركض) انزلق
+TutorialStrings/ItemsPrompt	استخدم الأدوات
+TutorialStrings/GrapplePrompt	تعلّق بالأسقف المضيئة\n(استمر بالضغط)
+TutorialStrings/BoostPrompt	تسارع
+TutorialStrings/WallJumpPrompt	قفزة الجدار\n(اضغط الاتجاه المعاكس للجدار)
+TutorialStrings/SuddenDeathScreenPrompt	موت مفاجئ!
+TutorialStrings/RocketsScreenPrompt	صواريخ قادمة!
+TutorialStrings/BuildingSpeedSection3V2	طريقة أخرى لزيادة سرعتك هي استخدام أسقف الخطاف للتأرجح بشكل متكرر بزاوية 90°.\n\nتأرجح من الخطاف، ثم عندما يصبح حبل الخطاف عموديًا تمامًا، اضغط القفز باستمرار. من المهم جدًا الاستمرار بالضغط.\nثم اترك القفز وابدأ أرجحة أخرى. كرر ذلك وستبدأ برؤية أثر السرعة الفائقة.
+MenuStrings/Loading	جارٍ التحميل
+MenuStrings/ErrorMessageControllerDisconnected	انفصلت يد التحكم
+MenuStrings/ErrorMessageNoInternet	خطأ في الشبكة. تحقق من اتصالك وحاول مرة أخرى.
+MenuStrings/OK	موافق
+MenuStrings/Yes	نعم
+MenuStrings/No	لا
+MenuStrings/Confirm	تأكيد
+MenuStrings/Cancel	إلغاء
+MenuStrings/ConnectingToServers	جارٍ الاتصال بالخوادم...
+MenuStrings/LobbyName	ردهة {0}
+MenuStrings/Players	اللاعبون
+MenuStrings/JoiningLobby	جارٍ الانضمام إلى الردهة...
+MenuStrings/ErrorMessageJoinLobby	تعذّر الانضمام إلى الردهة. حاول لاحقًا.
+MenuStrings/LeavingLobby	جارٍ مغادرة الردهة
+MenuStrings/CreatingLobby	جارٍ إنشاء الردهة...
+MenuStrings/ChangingRegion	جارٍ تغيير المنطقة
+MenuStrings/PlayerLeaveMatchMessage	لا يمكن متابعة المباراة لأن {0} غادر
+MenuStrings/RegionRU	روسيا
+MenuStrings/RegionHK	هونغ كونغ
+MenuStrings/RegionIN	الهند
+MenuStrings/RegionZA	جنوب أفريقيا
+MenuStrings/RegionSA	أمريكا الجنوبية
+MenuStrings/RegionAU	أستراليا
+MenuStrings/RegionASIA	آسيا
+MenuStrings/RegionKR	كوريا الجنوبية
+MenuStrings/RegionJP	اليابان
+MenuStrings/RegionEU	أوروبا
+MenuStrings/RegionUSW	أمريكا، الغرب
+MenuStrings/RegionUS	أمريكا، الشرق
+MenuStrings/Best	الأفضل
+MenuStrings/ShowLobbyPasscode	إظهار رمز الردهة
+MenuStrings/HideLobbyPasscode	إخفاء رمز الردهة
+MenuStrings/TimerInSeconds	{0}ث
+MenuStrings/PressAnyButton	اضغط أي زر
+MenuStrings/Back	رجوع
+MenuStrings/LocalVersus	لعب محلي
+MenuStrings/Online	أونلاين
+MenuStrings/Practice	تدريب
+MenuStrings/Exit	خروج
+MenuStrings/Play	العب
+MenuStrings/Extras	إضافات
+MenuStrings/Settings	الإعدادات
+MenuStrings/ChangeSkin	تغيير المظهر
+MenuStrings/Ready	جاهز
+MenuStrings/AddCPU	أضف كمبيوتر
+MenuStrings/Join	انضم
+MenuStrings/CPULevel	مستوى الكمبيوتر
+MenuStrings/CPUDifficulty1	سهل
+MenuStrings/CPUDifficulty2	متوسط
+MenuStrings/CPUDifficulty3	صعب
+MenuStrings/Runner	المتسابق
+MenuStrings/MaximizeView	تكبير العرض
+MenuStrings/Minimize	تصغير
+MenuStrings/Random	عشوائي
+MenuStrings/Controls	التحكم
+MenuStrings/Default	افتراضي
+MenuStrings/ExperiencePointsFormat	{0}/{1} نقطة
+MenuStrings/AddANewProfile	أضف ملف تحكم جديد
+MenuStrings/DeleteProfile	احذف الملف
+MenuStrings/ControlProfiles	ملفات التحكم
+MenuStrings/Profile	الملف
+MenuStrings/NameYourNameProfile	سمِّ ملفك
+MenuStrings/NewName	اسم جديد
+MenuStrings/AddProfile	أضف ملفًا
+MenuStrings/Delete	حذف
+MenuStrings/DeleteProfilePrompt	هل أنت متأكد من حذف هذا الملف؟
+MenuStrings/SelectProfileToDelete	اختر الملف الذي تريد حذفه:
+MenuStrings/SelectActionModifyInput	اختر الحركة لتعديل زرها:
+MenuStrings/New	جديد
+MenuStrings/Old	قديم
+MenuStrings/EnterNewKey	اضغط المفتاح الجديد
+MenuStrings/EnterNewButton	اضغط الزر الجديد
+MenuStrings/ResetToDefault	استعادة الافتراضي
+MenuStrings/Apply	تطبيق
+MenuStrings/ResetProfileDefaultPrompt	هل تريد إعادة أزرار ملف التحكم هذا إلى الافتراضي؟
+MenuStrings/SelectNewInput	اختر الزر الجديد:
+MenuStrings/Resume	متابعة
+MenuStrings/Restart	إعادة
+MenuStrings/Modifiers	المعدِّلات
+MenuStrings/LeaveRaceWarning	مغادرة السباق؟
+MenuStrings/LeaveRace	غادر السباق
+MenuStrings/InfiniteBoost	تسارع لا نهائي
+MenuStrings/GameSpeed	سرعة اللعبة
+MenuStrings/FrameByFrame	إطارًا بإطار
+MenuStrings/PersonalBestGhost	شبح أفضل أداء شخصي
+MenuStrings/ResetPersonalBest	صفّر أفضل أداء شخصي
+MenuStrings/Start	ابدأ
+MenuStrings/CPUDifficulty4	ظالم
+MenuStrings/Editing...	جارٍ التعديل...
+MenuStrings/Leave	مغادرة
+MenuStrings/CharacterSelectTip	تلميح: يلزم متسابقان على الأقل لهذا السباق.
+MenuStrings/Edit	تعديل
+MenuStrings/ExitFrameByFrame	الخروج من وضع إطار بإطار
+MenuStrings/NextFrame	الإطار التالي
+MenuStrings/FocusOnPlayer	التركيز على اللاعب
+MenuStrings/FocusOnGhost	التركيز على الشبح
+MenuStrings/OpenItemList	افتح قائمة الأدوات
+MenuStrings/ReleaseToConfirm	اترك للتأكيد
+MenuStrings/Jump	قفز
+MenuStrings/Slide	انزلاق
+MenuStrings/GrappleHook	خطاف
+MenuStrings/UsePickup	استخدام الأداة
+MenuStrings/Boost	تسارع
+MenuStrings/Taunt	استفزاز
+MenuStrings/ChangeLayout	تغيير التصميم
+MenuStrings/Deciding...	جارٍ الاختيار...
+MenuStrings/MetroLayout1Name	المترو A
+MenuStrings/MetroLayout2Name	المترو B
+MenuStrings/CasinoLayout1Name	الكازينو A
+MenuStrings/CasinoLayout2Name	الكازينو B
+MenuStrings/MuseumLayout1Name	المتحف A
+MenuStrings/MuseumLayout2Name	المتحف B
+MenuStrings/CPU	كمبيوتر
+MenuStrings/Movement	الحركة
+MenuStrings/Arrows	الأسهم
+MenuStrings/Right	يمين
+MenuStrings/Left	يسار
+MenuStrings/Finish!	النهاية!
+MenuStrings/CatchPhrase01	سهلة جدًا!
+MenuStrings/CatchPhrase02	رائع!
+MenuStrings/MatchesWon	المباريات الفائزة
+MenuStrings/RankedWon	التصنيفية الفائزة
+MenuStrings/CurrentRank	التصنيف الحالي
+MenuStrings/TopRank	أعلى تصنيف
+MenuStrings/Overview	نظرة عامة
+MenuStrings/MostUsedCharacter	الشخصية الأكثر استخدامًا
+MenuStrings/Matches	المباريات
+MenuStrings/PlayerIcon	أيقونة اللاعب
+MenuStrings/PlayerTitle	لقب اللاعب
+MenuStrings/PlayerBannerBackground	خلفية لافتة اللاعب
+MenuStrings/MatchEntranceBanner	خلفية لافتة اللاعب
+MenuStrings/WinnerCatchphrase	عبارة الفوز
+MenuStrings/BreakingNews	عاجل
+MenuStrings/Select	اختر
+MenuStrings/RankedMatch	مباراة تصنيفية
+MenuStrings/QuickMatch	مباراة سريعة
+MenuStrings/8PlayersMatch	مباراة 8 لاعبين
+MenuStrings/CustomMatch	مباراة مخصصة
+MenuStrings/CreateLobby	إنشاء ردهة
+MenuStrings/EnterPublicLobby	دخول ردهة عامة
+MenuStrings/RankedMatchDescription	تنافس ضد متسابقين رائعين بمستوى مهارتك في مباريات حماسية تحبس الأنفاس!
+MenuStrings/QuickMatchDescription	العب ضد متسابقين من حول العالم في مباريات ودية ممتعة.
+MenuStrings/8PlayersMatchDescription	عِش فوضى خالصة في طور 8 لاعبين شامل!
+MenuStrings/CustomMatchDescription	ضع قوانينك الخاصة في ردهة والعب ضد أصدقائك.
+MenuStrings/CreateLobbyDescription	أنشئ ردهة عامة أو خاصة تضع فيها قوانينك.
+MenuStrings/EnterPublicLobbyDescription	ابحث عن ردهة مخصصة عامة بالإعدادات التي تفضلها.
+MenuStrings/EnterPrivateLobby	دخول ردهة خاصة
+MenuStrings/EnterPrivateLobbyDescription	ادخل ردهة خاصة برمز دخول.
+MenuStrings/Training	تمرين حر
+MenuStrings/TrainingDescription	لا خصوم ولا روبوتات تقطع انسيابك. استكشف كل بيئة على راحتك، واكتشف طرقًا لتحسين سرعتك.
+MenuStrings/AdvancedTutorial	الدروس المتقدمة
+MenuStrings/AdvancedTutorialDescription	مستعد للوصول إلى السرعة القصوى؟ تعلّم كل الحيل والأسرار لتصبح أسرع متسابق في العالم!
+MenuStrings/BasicTutorial	الدرس الأساسي
+MenuStrings/BasicTutorialDescription	تعلّم أساسيات اللعبة في مباراة تعليمية سريعة!
+MenuStrings/CratesAndBombs	الصناديق والقنابل
+MenuStrings/CratesAndBombsDescription	تعلّم كيف تستخدم الصناديق والقنابل لإيقاع خصومك في المآزق.
+MenuStrings/GoldenHook	الخطاف الذهبي
+MenuStrings/FreezeRay	شعاع التجميد
+MenuStrings/Rocket	صاروخ
+MenuStrings/Fireball	كرة نارية
+MenuStrings/Shockwave	موجة صادمة
+MenuStrings/BuildingSpeed	بناء السرعة
+MenuStrings/MaintainingSpeed	الحفاظ على السرعة
+MenuStrings/SwitchingDirections	تغيير الاتجاه
+MenuStrings/ClimbingWalls	تسلق الجدران
+MenuStrings/GoldenHookDescription	سئمت من الخصوم الذين يسحبونك من الخلف؟ تعلّم كل الطرق لتنجو من مخالب الخطاف الذهبي.
+MenuStrings/FreezeRayDescription	تعلّم كيف تكسر الجليد أسرع عندما تتجمد، وكيف تتفادى شعاع الجليد تمامًا.
+MenuStrings/RocketDescription	للصواريخ زر سري مخفي تحت الزعانف. تعلّم استخدام الصواريخ بطريقة بديلة.
+MenuStrings/FireballDescription	تعلّم كيف تكسر الكرات النارية قواعد المكان بطرق كثيرة.
+MenuStrings/ShockwaveDescription	تعلّم كيف تقوّي موجاتك الصادمة.
+MenuStrings/BuildingSpeedDescription	هل تساءلت يومًا كيف يصل بعض المتسابقين إلى سرعات خيالية؟ إليك الطريقة!
+MenuStrings/MaintainingSpeedDescription	لا تبطئ أبدًا مهما حدث! تعلّم كيف تبقى بأقصى سرعة.
+MenuStrings/SwitchingDirectionsDescription	عندما تحتاج إلى منعطف ضيق. تعلّم كيف تعكس اندفاعك في لحظة.
+MenuStrings/ClimbingWallsDescription	اصعد إلى القمة! تعلّم كيف تتحرك على الجدران للأعلى بطرق مختلفة.
+MenuStrings/PublicLobby	ردهة عامة
+MenuStrings/PrivateLobby	ردهة خاصة
+MenuStrings/PublicLobbyDescription	يمكن لأي شخص رؤية هذه الردهات والدخول إليها.
+MenuStrings/PrivateLobbyDescription	لا يمكن دخول هذه الردهات إلا برمز.
+MenuStrings/Name	الاسم
+MenuStrings/Searching...	جارٍ البحث...
+MenuStrings/NoPublicLobbiesFound	لم يُعثر على ردهات عامة
+MenuStrings/NoPublicLobbiesFoundDescription	ابحث مجددًا أو أنشئ ردهتك الخاصة!
+MenuStrings/Refresh	تحديث
+MenuStrings/PlayerLimit	حد اللاعبين
+MenuStrings/PublicLobbySettings	إعدادات الردهة العامة
+MenuStrings/PrivateLobbySettings	إعدادات الردهة الخاصة
+MenuStrings/LevelShort	مستوى
+MenuStrings/Customization	التخصيص
+MenuStrings/EnterPasscodeDescription	أدخل رمز الردهة الخاصة
+MenuStrings/ConnectingToPrivateLobby	جارٍ الاتصال بالردهة الخاصة...
+MenuStrings/ErrorJoiningLobby	تعذّر الانضمام إلى الردهة. حاول لاحقًا.
+MenuStrings/NewVersionAlert	يتوفر تحديث مطلوب للعبة.
+MenuStrings/ErrorServer	تعذّر الاتصال باللعبة. تحقق من اتصالك بالإنترنت.
+MenuStrings/ErrorPrivilege	فشل الاتصال بالخدمات عبر الإنترنت.
+MenuStrings/ErrorCreatingLobby	تعذّر إنشاء ردهة جديدة. حاول لاحقًا.
+MenuStrings/ErrorLobbyFull	الردهة ممتلئة.
+MenuStrings/ErrorLobbyUnavailable	الردهة لم تعد متاحة.
+MenuStrings/PlayersReadyFormat	{0}/{1} جاهز
+MenuStrings/Opponents	الخصوم
+MenuStrings/Winner	الفائز
+MenuStrings/Go	انطلق!
+MenuStrings/Score	النتيجة
+MenuStrings/Experience	الخبرة
+MenuStrings/CharacterLevel	مستوى الشخصية
+MenuStrings/SelectAnOption	اختر خيارًا:
+MenuStrings/Graphics	الرسوميات
+MenuStrings/Audio	الصوت
+MenuStrings/Game	اللعبة
+MenuStrings/ScreenResolution	دقة الشاشة
+MenuStrings/Quality	الجودة
+MenuStrings/DisplayMode	وضع العرض
+MenuStrings/VSync	المزامنة الرأسية
+MenuStrings/GraphicsQuality1	منخفضة
+MenuStrings/GraphicsQuality2	متوسطة
+MenuStrings/GraphicsQuality3	عالية
+MenuStrings/DisplayMode1	ملء الشاشة
+MenuStrings/DisplayMode3	نافذة
+MenuStrings/DisplayMode2	نافذة بلا حواف
+MenuStrings/KeepChanges	احتفظ بالتغييرات
+MenuStrings/Revert	تراجع
+MenuStrings/ChangeResolutionMessage	هل أنت متأكد من تغيير الدقة؟
+MenuStrings/MasterVolume	الصوت الرئيسي
+MenuStrings/Music	الموسيقى
+MenuStrings/Ambient	الأجواء
+MenuStrings/SFX	المؤثرات
+MenuStrings/Rumble	الاهتزاز
+MenuStrings/PlayerIndicator	مؤشر اللاعب
+MenuStrings/SuddenDeathColor	لون الموت المفاجئ
+MenuStrings/ShowTrails	إظهار الآثار
+MenuStrings/Change	تغيير
+MenuStrings/Red	أحمر
+MenuStrings/Blue	أزرق
+MenuStrings/White	أبيض
+MenuStrings/Yelow	أصفر
+MenuStrings/Green	أخضر
+MenuStrings/Black	أسود
+MenuStrings/Chosen	المختار
+MenuStrings/SelectColor	اختر لونًا
+MenuStrings/PreferredRegion	المنطقة المفضلة
+MenuStrings/CameraShake	اهتزاز الكاميرا
+MenuStrings/QuickMatchRankRange	نطاق تصنيف المباراة السريعة
+MenuStrings/Continue	متابعة
+MenuStrings/EntryLeague	دوري المبتدئين الأول
+MenuStrings/BeginnerLeague	دوري المبتدئين
+MenuStrings/AdvancedLeague	الدوري المتقدم
+MenuStrings/ExpertLeague	دوري الخبراء
+MenuStrings/BronzeLeague	الدوري البرونزي
+MenuStrings/SilverLeague	الدوري الفضي
+MenuStrings/GoldLeague	الدوري الذهبي
+MenuStrings/PlatinumLeague	الدوري البلاتيني
+MenuStrings/DiamondLeague	الدوري الماسي
+MenuStrings/SuperSpeed	سرعة فائقة
+MenuStrings/Double	ضربة مزدوجة
+MenuStrings/Triple	ضربة ثلاثية
+MenuStrings/Backfired	انقلب عليك
+MenuStrings/BigAir	طيران طويل
+MenuStrings/Tackle	اصطدام
+MenuStrings/Gotcha	أمسكتك
+MenuStrings/Revenge	انتقام
+MenuStrings/StillAlive	ما زلت حيًا
+MenuStrings/Dodged	تفادي
+MenuStrings/TheDistance	من بعيد
+MenuStrings/Freeze	تجميد
+MenuStrings/Deflected	ارتداد
+MenuStrings/Blocked	صدّ
+MenuStrings/PersonalBest	أفضل أداء شخصي
+MenuStrings/Minutes	دقائق
+MenuStrings/Seconds	ثوانٍ
+MenuStrings/Milliseconds	أجزاء من الثانية
+MenuStrings/BasicTutorialConfirmationDescription	هل أنت متأكد من إعادة لعب الدرس الأساسي؟
+MenuStrings/Completed	مكتمل
+MenuStrings/BasicTutorialConfirmationTitle	ليس بهذه السرعة
+MenuStrings/MatchesFormat	{0} مباراة
+MenuStrings/ItemsTitle	الأدوات
+MenuStrings/MechanicsTitle	المهارات
+MenuStrings/SuperSpeedDescription	حقق سرعات تتجاوز حدود البشر!
+MenuStrings/DoubleDescription	أصب شخصيتين بأداة في الوقت نفسه.
+MenuStrings/TripleDescription	أصب 3 شخصيات بأداة في الوقت نفسه.
+MenuStrings/BackfiredDescription	أصبت نفسك بأداتك.
+MenuStrings/TackleDescription	أصب خصمًا بالاصطدام.
+MenuStrings/DodgedDescription	تفاديت أداة.
+MenuStrings/StillAliveDescription	نجوت بأعجوبة من يد الهلاك!
+MenuStrings/RevengeDescription	أصب خصمًا أصابك سابقًا بالأداة نفسها.
+MenuStrings/GotchaDescription	أمسك خصمًا بالخطاف الذهبي.
+MenuStrings/TheDistanceDescription	أمسك خصمًا بالخطاف الذهبي من مسافة بعيدة.
+MenuStrings/FreezeDescription	جمّد خصمًا واحدًا أو أكثر.
+MenuStrings/DeflectedDescription	اعكس الكرة النارية بالموجة الصادمة.
+MenuStrings/BlockedDescription	اصدّ صاروخًا أو خطافًا ذهبيًا بصندوقك.
+MenuStrings/BigAirDescription	حلّق في الهواء لوقت طويل.
+MenuStrings/TreasureDescription	إنه سر على الجميع.
+MenuStrings/Treasure	كنز
+MenuStrings/PromotedTo	تمت ترقيتك إلى
+MenuStrings/Skip	تخطَّ
+MenuStrings/Voting	جارٍ التصويت...
+MenuStrings/Quick	سريعة
+MenuStrings/Ranked	تصنيفية
+MenuStrings/Custom	مخصصة
+MenuStrings/8Players	8 لاعبين
+MenuStrings/News	الأخبار
+MenuStrings/MatchPlayed	مباراة واحدة
+MenuStrings/PublicLobbies	الردهات العامة
+MenuStrings/GameMode	طور اللعب
+MenuStrings/CustomLobby	ردهة مخصصة
+MenuStrings/PrivateLobbies	الردهات الخاصة
+MenuStrings/GeneticsLayout1Name	المختبر السري A
+MenuStrings/GeneticsLayout2Name	المختبر السري B
+MenuStrings/TournamentModeDescription	ادخل حدث إقصاء ملحمي من 64 لاعبًا تتنافس فيه على المركز الأول أو تجلس وتشاهد الفوضى.
+MenuStrings/Tournament	البطولة
+MenuStrings/Skin	المظهر
+MenuStrings/Coming Soon!	قريبًا!
+MenuStrings/CreatePublicLobbyDescription	أنشئ ردهة عامة يمكن لأي شخص الانضمام إليها واللعب
+MenuStrings/CreatePrivateLobbyDescription	أنشئ ردهة خاصة لا يمكن دخولها إلا برمز
+MenuStrings/SpeedRunnerCostume1	بدلة البطل
+MenuStrings/SpeedRunnerCostume2	بدلة التدريب
+MenuStrings/SpeedRunnerCostume3	السرعة الذهبية
+MenuStrings/MoonrakerCostume1	بدلة البطل
+MenuStrings/MoonrakerCostume2	سيدة الفضاء
+MenuStrings/UnicCostume1	بدلة البطل
+MenuStrings/UnicCostume2	روديو
+MenuStrings/UnicCostume3	الإوزة الذهبية
+MenuStrings/HotheadCostume1	بدلة البطل
+MenuStrings/HotheadCostume2	لهب أوماو
+MenuStrings/TripleCrate	صندوق ثلاثي
+MenuStrings/Crate	صندوق
+MenuStrings/RemoteBomb	قنبلة عن بعد
+MenuStrings/InviciDrill	المثقاب الحصين
+MenuStrings/RestartRaceWarning	إعادة السباق؟
+MenuStrings/ExitGame	الخروج من اللعبة
+MenuStrings/ExitGameWarning	هل أنت متأكد من الخروج؟
+MenuStrings/InviteFriends	ادعُ أصدقاءك
+MenuStrings/HoldToLeave	استمر بالضغط للمغادرة
+MenuStrings/Run	اركض
+MenuStrings/MatchCannotContinueMessage	لا يمكن متابعة المباراة
+MenuStrings/PlayerHasLeftMessage	غادر {0}
+MenuStrings/UnableToConnect	تعذّر الاتصال
+MenuStrings/UnableToConnectDescription	هل تريد اللعب دون اتصال أم محاولة إعادة الاتصال بالخادم؟
+MenuStrings/ContinueOffline	المتابعة دون اتصال
+MenuStrings/Reconnect	إعادة الاتصال
+MenuStrings/TimeLimit	الحد الزمني
+MenuStrings/Remaining	المتبقي
+MenuStrings/PlayerCountFormat	{0} لاعبين
+MenuStrings/NextMatch	المباراة التالية:
+MenuStrings/Authenticating	جارٍ التحقق...
+MenuStrings/WaitingNextMatch	بانتظار المباراة التالية
+MenuStrings/FindingPlayers	جارٍ البحث عن لاعبين
+MenuStrings/CurrentPlayersFormat	اللاعبون الحاليون {0}
+MenuStrings/TournamentWinnerTitle	ملك السرعة
+MenuStrings/TournamentWinnerSubtitle	الجديد
+MenuStrings/Elimination	إقصاء
+MenuStrings/Qualified	متأهل
+MenuStrings/TournamentOver	انتهت البطولة: انفجرت
+MenuStrings/TournamentOverDescription	ماذا تريد أن تفعل الآن؟
+MenuStrings/ContinueAsSpectator	المتابعة كمشاهد
+MenuStrings/ReturnToMainMenu	العودة إلى القائمة الرئيسية
+MenuStrings/Trails	الآثار
+MenuStrings/SwiftPeaksLayout1Name	القمم السريعة A
+MenuStrings/SwiftPeaksLayout2Name	القمم السريعة B
+MenuStrings/Playground	ساحة اللعب
+MenuStrings/PlaygroundMatchDescription	الفوضى تعمّ! العب أطوارًا بديلة تقلب اللعبة رأسًا على عقب. تتغير كل أسبوع.
+MenuStrings/Spectating	تشاهد
+MenuStrings/Joining	جارٍ الانضمام...
+MenuStrings/JoinAsContender	انضم كمتنافس
+MenuStrings/JoinAsSpectator	انضم كمشاهد
+MenuStrings/JoinAsContenderDescription	العب في جدول بطولة يواجه فيه 64 متسابقًا بعضهم في مجموعات، ويتأهل الفائزون حتى يبقى واحد فقط.
+MenuStrings/JoinAsSpectatorDescription	شاهد البطولة وراهن على عدة متنافسين وهم يشقّون طريقهم إلى القمة.
+MenuStrings/TournamentPasscode	رمز البطولة
+MenuStrings/Phase	المرحلة
+MenuStrings/Spectators	المشاهدون
+MenuStrings/SortByFormat	الترتيب حسب {0}
+MenuStrings/Order:	الترتيب:
+MenuStrings/Search	بحث
+MenuStrings/EnterTournamentPasscodeMessage	أدخل رمز البطولة
+MenuStrings/NoTournamentsAvailableToSpectate	لا توجد بطولات متاحة للمشاهدة
+MenuStrings/TrySearchingAgain	حاول البحث مجددًا لاحقًا!
+MenuStrings/TournamentJoinFail	تعذّر الانضمام إلى البطولة
+MenuStrings/TryAgainLater	حاول مرة أخرى لاحقًا
+MenuStrings/Retry	أعد المحاولة
+MenuStrings/NotStarted	لم تبدأ
+MenuStrings/TournamentPhase0	الجولة 1
+MenuStrings/TournamentPhase1	الجولة 2
+MenuStrings/TournamentPhase2	نصف النهائي
+MenuStrings/TournamentPhase3	النهائي
+MenuStrings/ActiveMatchesFormat	{0} مباريات جارية
+MenuStrings/Match	مباراة
+MenuStrings/Waiting	بالانتظار...
+MenuStrings/UnableToSpectate	تعذّرت المشاهدة
+MenuStrings/Spectate	شاهد
+MenuStrings/Title1	خطوة صغيرة
+MenuStrings/Title2	نحو النجوم
+MenuStrings/SpeedRunner	سبيدرنر
+MenuStrings/Hothead	هوتهيد
+MenuStrings/Unic	يونيك
+MenuStrings/Moonraker	مونريكر
+MenuStrings/Title3	على أهبة الانطلاق
+MenuStrings/Title4	أليس هذا رائعًا؟
+MenuStrings/Title5	تعلّق مثالي
+MenuStrings/Title6	حارق المطاط
+MenuStrings/Title7	أذكى الأذكياء
+MenuStrings/Title8	تعثّر بصندوق ذات مرة
+MenuStrings/Title9	أسرع منك
+MenuStrings/Title10	ملك السرعة
+MenuStrings/TitleSpeedrunner1	بطل نيو راش سيتي
+MenuStrings/TitleSpeedrunner2	الحارس السريع
+MenuStrings/TitleSpeedrunner3	الحامي الخاطف
+MenuStrings/TitleSpeedrunner4	الفارس السريع
+MenuStrings/TitleHothead1	روح السرعة العريقة
+MenuStrings/TitleHothead2	سريع الغضب
+MenuStrings/TitleHothead3	الرجل المشتعل
+MenuStrings/TitleHothead4	الأكثر سخونة
+MenuStrings/TitleMoonraker1	ملكة القمر
+MenuStrings/TitleMoonraker2	فتاة في مهمة
+MenuStrings/TitleMoonraker3	لاوية الزمن
+MenuStrings/TitleMoonraker4	منقذة المستقبل
+MenuStrings/TitleUnic1	نجم نيو راش سيتي
+MenuStrings/TitleUnic2	جمال لا يضاهى
+MenuStrings/TitleUnic3	سريع ومذهل
+MenuStrings/TitleUnic4	فحول وردية
+MenuStrings/TitleCosmonaut1	عاشق بذور عباد الشمس
+MenuStrings/TitleCosmonaut2	مع التيار
+MenuStrings/TitleCosmonaut3	المستنير
+MenuStrings/TitleCosmonaut4	القائد الروحي في اللعبة
+MenuStrings/TitleOnion1	اليقظ دائمًا
+MenuStrings/TitleOnion2	العجوز
+MenuStrings/TitleOnion3	الذي يركض
+MenuStrings/TitleOnion4	طائري الأزرق
+MenuStrings/TitleManekiNeko1	لاعب من الطراز الأول
+MenuStrings/TitleManekiNeko3	لا يُعاقب أبدًا
+MenuStrings/TitleManekiNeko4	شكرًا لخسارتك :3
+MenuStrings/TitleDart1	الإبداع الأعظم
+MenuStrings/TitleDart2	مسخ جيني
+MenuStrings/TitleDart3	الخطر البرمائي
+MenuStrings/TitleDart4	أنا الأفضل
+MenuStrings/TitleRocket1	إلى القمر
+MenuStrings/TitleRocket2	عالم صواريخ
+MenuStrings/TitleRemoteBomb1	قنابل!!
+MenuStrings/TitleRemoteBomb2	فني متفجرات
+MenuStrings/TitleFreezeRay1	أبرد لاعب
+MenuStrings/TitleFreezeRay2	ملك البرود
+MenuStrings/TitleCrates1	خطر المرحلة
+MenuStrings/TitleCrates2	ملاكم محترف
+MenuStrings/TitleIniviciDrill1	السلامة المهنية
+MenuStrings/TitleIniviciDrill2	لا يُقهر
+MenuStrings/TitleFireBall1	أصلع
+MenuStrings/TitleFireBall2	الحرارة الكبرى
+MenuStrings/TitleShockwave1	سريع بشكل صادم
+MenuStrings/TitleShockwave2	راكب الموجة
+MenuStrings/TitleGoldenHook1	اللاسع الذهبي
+MenuStrings/TitleGoldenHook2	قناص دقيق
+MenuStrings/TitleBasicTutorial	الوافد الجديد
+MenuStrings/TitleBuildingSpeed	مكتشف القوى السرية
+MenuStrings/TitleMaintainingSpeed	قوة لا توقف
+MenuStrings/TitleSwitchingDirections	آلة التعرج
+MenuStrings/TitleClimbingWalls	متسلق خطير
+MenuStrings/TitleBeginnerLeague	بدايات متواضعة
+MenuStrings/TitleAdvancedLeague	موهبة واعدة
+MenuStrings/TitleExpertLeague	نجم صاعد
+MenuStrings/TitleBronzeLeague	استمر ولا تتوقف
+MenuStrings/TitleSilverLeague	الرحلة قبل الوجهة
+MenuStrings/TitleGoldLeague	في قمة الاجتهاد
+MenuStrings/TitlePlatinumLeague	أصبحت ماهرًا
+MenuStrings/TitleDiamondLeague	بلغت القمة
+MenuStrings/TitleMetro1	ابن المدينة
+MenuStrings/TitleMetro2	المحترف الهادئ
+MenuStrings/TitleSSRoyale1	أنت قرصان!
+MenuStrings/TitleSSRoyale2	لحية مجيدة
+MenuStrings/TitleMuseum1	سارق المباراة
+MenuStrings/TitleMuseum2	أحب الديناصورات
+MenuStrings/TitleCasino1	حالفني الحظ
+MenuStrings/TitleCasino2	بلاك جاك
+MenuStrings/TitleSwiftPeaks1	عيد ميلاد مجيد!
+MenuStrings/TitleSwiftPeaks2	بابا نويل حقيقي
+MenuStrings/TitleSecretLab1	نركض بسلام
+MenuStrings/TitleSecretLab2	لن يوقفونا جميعًا
+MenuStrings/HotheadCostume4	ميلو
+MenuStrings/HotheadCostume3	القلب الأصفر
+MenuStrings/UnicCostume4	رجل قوس قزح
+MenuStrings/MoonrakerCostume4	بصيرة المستقبل
+MenuStrings/MoonrakerCostume3	البصيرة الذهبية
+MenuStrings/SpeedrunnerCostume3	ضربة الكهرمان
+MenuStrings/SpeedrunnerCostume4	المنطقة الحمراء
+MenuStrings/Region	المنطقة
+MenuStrings/Passcode	الرمز
+MenuStrings/CatchPhrase03	أنا مستعجل يا عزيزي
+MenuStrings/CatchPhrase04	انظر كيف أنطلق
+MenuStrings/CatchPhrase05	المدينة تحتاجني
+MenuStrings/CatchPhrase06	مع التيار
+MenuStrings/CatchPhrase07	سريع ومنتفخ
+MenuStrings/CatchPhrase08	لازم أسرع
+MenuStrings/CatchPhrase09	أقوى متعلّق
+MenuStrings/CatchPhrase10	أسرع من السرعة
+MenuStrings/CatchPhrase11	رعد وبرق
+MenuStrings/CatchPhrase12	لم تكن لديك فرصة
+MenuStrings/CatchPhrase13	يا للهول، قالت الآنسة مولي
+MenuStrings/CatchPhrase14	ابتهجوا أيها الرائعون
+MenuStrings/CatchPhrase15	كلها مهارة يا عزيزي
+MenuStrings/CatchPhrase16	رصاصة مسرعة
+MenuStrings/CatchPhrase17	لا شيء يوقفني الآن
+MenuStrings/CatchPhrase18	لقد عدت إلى البيت
+MenuStrings/CatchPhrase19	ملك بحروف من ذهب
+MenuStrings/CatchPhrase20	سرعة 100
+MenuStrings/CatchPhrase21	أنا ببساطة أفضل منك
+MenuStrings/NoMatchesToSpectateMessage	لا توجد مباريات متاحة للمشاهدة
+MenuStrings/ManekiNekoCostume1	بدلة البطل
+MenuStrings/ManekiNekoCostume2	صدمة القطط
+MenuStrings/ManekiNekoCostume4	ميدوري نيكو
+MenuStrings/ManekiNekoCostume3	القطة المحظوظة
+MenuStrings/CosmonautCostume1	بدلة البطل
+MenuStrings/CosmonautCostume2	لوك
+MenuStrings/CosmonautCostume3	بانان
+MenuStrings/CosmonautCostume4	بوبي
+MenuStrings/OnionCostume1	بدلة الشرير
+MenuStrings/DartCostume1	بدلة الشرير
+MenuStrings/OnionCostume2	ذبابة
+MenuStrings/DartCostume2	المنطقة الحمراء
+MenuStrings/OnionCostume3	أوزيماندياس
+MenuStrings/OnionCostume4	شرودنغر
+MenuStrings/DartCostume4	بوكوي
+MenuStrings/DartCostume3	العينة 506
+MenuStrings/Dart	دارت
+MenuStrings/ManekiNeko	مانيكي نيكو
+MenuStrings/Cosmonaut	الرفيق رائد الفضاء
+MenuStrings/Onion	فالكون
+MenuStrings/FindingTournament	جارٍ البحث عن بطولة
+MenuStrings/Preparing	جارٍ التحضير
+MenuStrings/Estimated	التقدير:
+MenuStrings/TimeAlive	مدة البقاء
+MenuStrings/Rounds	الجولات
+MenuStrings/OptionsVSYNC	المزامنة الرأسية
+MenuStrings/ResultScreenSTATS	الإحصائيات
+MenuStrings/EditProfile	تعديل
+MenuStrings/JoinSelectScreen	انضم
+MenuStrings/SelectScreenTimeLimit	الحد الزمني
+MenuStrings/ResultScreenScore	النتيجة
+MenuStrings/PauseMenuYes	نعم
+MenuStrings/PauseMenuNo	لا
+MenuStrings/BasicTutorialBanner	الدرس الأساسي
+MenuStrings/StageSelectName	اختيار المرحلة
+MenuStrings/CharacterSelectName	اختيار الشخصية
+MenuStrings/MainMenuWishlist	أضف إلى قائمة الرغبات
+MenuStrings/MainMenuFeedback	أرسل ملاحظاتك
+MenuStrings/MainMenuComingSoon	قريبًا
+MenuStrings/MainMenuWishlistTitle	قائمة الرغبات
+MenuStrings/SwiftPeakLayout1Name	القمم السريعة A
+MenuStrings/SwiftPeakLayout2Name	القمم السريعة B
+MenuStrings/SecretLabLayout1Name	المختبر السري A
+MenuStrings/SecretLabLayout2Name	المختبر السري B
+MenuStrings/StartingSoon	تبدأ قريبًا
+MenuStrings/LanguageEN	العربية
+MenuStrings/LanguageES	الإسبانية
+MenuStrings/LanguageFR	الفرنسية
+MenuStrings/LanguageDE	الألمانية
+MenuStrings/LanguagePT-BR	البرتغالية البرازيلية
+MenuStrings/LanguageRU	الروسية
+MenuStrings/LanguageZH-Hans	الصينية (المبسطة)
+MenuStrings/LanguageJA	اليابانية
+MenuStrings/LanguageKO	الكورية
+MenuStrings/Language	اللغة
+MenuStrings/VoiceOver	التعليق الصوتي
+MenuStrings/StartingRoundFormat	تبدأ الجولة خلال {0}ث.
+MenuStrings/WaitingSpectators	بانتظار المشاهدين
+MenuStrings/GiveFeedback	أرسل ملاحظاتك
+MenuStrings/AddToWishlist	أضف إلى قائمة الرغبات
+MenuStrings/OpenBeta	نسخة تجريبية مفتوحة
+MenuStrings/LetsRun	لنركض!
+MenuStrings/OpenBetaMessage	شكرًا لانضمامك إلى تجربة SpeedRunners 2! تذكّر أن هذه أول نسخة عامة من اللعبة، فالأمور ما زالت في بدايتها وقد يتغير الكثير مع استمرارنا في التطوير والتحسين.\nسواء خضت سباقات SpeedRunners الأصلية أو كانت هذه أول تجربة لك، يسعدنا أن نسمع رأيك! شارك ملاحظاتك في الاستبيان أو انضم إلى ديسكورد للتواصل مع المجتمع ومعنا مباشرة.\nولا تنسَ إضافة اللعبة إلى قائمة رغباتك ودعوة أصدقائك للتجربة. حظًا موفقًا واستمتع!
+MenuStrings/Credits	فريق العمل
+MenuStrings/Trail	الأثر
+MenuStrings/PlayerIconDescription	تمسّك بقبعتك! فتحت أيقونة ملف شخصي جديدة أنيقة، صُممت للسرعة وجاهزة للتألق على لافتتك.
+MenuStrings/BannerBackgroundDescription	حصلت على لافتة جديدة كليًا! حان وقت لفت الأنظار وخطف الأضواء في مباراتك القادمة!
+MenuStrings/PlayerTitleDescription	يقال في نيو راش سيتي إنك نلت لقبًا جديدًا. ضعه تحت اسمك على لافتتك ليعرف الجميع مع من يتعاملون!
+MenuStrings/WinnerCatchphraseDescription	تتعلم كلمات جديدة لتتباهى بها عند فوزك بجولة، أليس كذلك؟
+MenuStrings/TrailsDescription	هذا ليس طيرانًا، إنه ركض بأناقة! أرِ العالم شكلك عندما تصل إلى السرعة الفائقة!
+MenuStrings/Rewind	إرجاع
+MenuStrings/SpeedUp	تسريع
+MenuStrings/TOP2	أفضل 2
+MenuStrings/Qualify	تأهّل
+MenuStrings/PhysicsTest	مرحلة الاختبار
+MenuStrings/GetReady!	استعد!
+MenuStrings/ActiveMatches	المباريات الجارية
+MenuStrings/CameraFOV	مجال رؤية الكاميرا
+MenuStrings/CameraFOVLow	منخفض
+MenuStrings/CameraFOVMedium	متوسط
+MenuStrings/CameraFOVHigh	مرتفع
+MenuStrings/DetailedRopeEffect	تأثير حبل مفصّل
+MenuStrings/RoundFormat	الجولة {0}
+MenuStrings/Finals	النهائي
+MenuStrings/Semi-Finals	نصف النهائي
+MenuStrings/HangOn	انتظر قليلًا
+MenuStrings/JoinTournament	انضم إلى البطولة
+MenuStrings/JoinWithPasscode	انضم برمز
+MenuStrings/Emotes	الإيماءات
+MenuStrings/ChangeMode	تغيير الطور
+MenuStrings/EmotesEnabled	الإيماءات مفعّلة
+MenuStrings/ChatEnabled	الدردشة مفعّلة
+MenuStrings/EnterText	اكتب نصًا....
+MenuStrings/CloseChat	إغلاق
+MenuStrings/Chat	دردشة
+MenuStrings/Matchmaking	البحث عن مباراة
+MenuStrings/NextReward	المكافأة التالية
+MenuStrings/FinalLap	اللفة الأخيرة
+MenuStrings/HotheadCostume5	نار الأثير
+MenuStrings/HotheadCostume6	اللهب المقدس
+MenuStrings/HotheadCostume7	الجذور العميقة
+MenuStrings/HotheadCostume8	الجحيم
+MenuStrings/SpeedRunnerCostume5	الأرجحة القديمة
+MenuStrings/SpeedRunnerCostume6	الخطوة المزدوجة
+MenuStrings/SpeedRunnerCostume7	السرعة الإلهية
+MenuStrings/SpeedRunnerCostume8	المعكوس
+MenuStrings/MoonRakerCostume5	الشرارة النجمية
+MenuStrings/MoonRakerCostume6	عيون المجرة
+MenuStrings/MoonRakerCostume7	جيش القمر
+MenuStrings/MoonRakerCostume8	المادة المظلمة
+MenuStrings/ManekiNekoCostume5	كيتسوني
+MenuStrings/ManekiNekoCostume6	أوني
+MenuStrings/ManekiNekoCostume7	باكو
+MenuStrings/ManekiNekoCostume8	يوكي أونا
+MenuStrings/FalconCostume5	فيلينا
+MenuStrings/FalconCostume6	العنقاء
+MenuStrings/FalconCostume7	القبو
+MenuStrings/FalconCostume8	المواجهة
+MenuStrings/CosmonautCostume5	ليمون
+MenuStrings/CosmonautCostume6	برتقال
+MenuStrings/CosmonautCostume7	توت أزرق
+MenuStrings/CosmonautCostume8	ثوم
+MenuStrings/UnicCostume5	فوكو
+MenuStrings/UnicCostume6	كابوس الفجر
+MenuStrings/UnicCostume7	موستانغ
+MenuStrings/UnicCostume8	القمر الدموي
+MenuStrings/FrogmanCostume5	أم الضفادع
+MenuStrings/FrogmanCostume6	السم المقدس
+MenuStrings/FrogmanCostume7	سروال الاختبار 683
+MenuStrings/FrogmanCostume8	النظير X
+MenuStrings/SkinDescription	حافظ على مظهر متسابقك متجددًا بالألوان الجديدة المتنوعة!
+MenuStrings/FirstPlace	الأول
+MenuStrings/SecondPlace	الثاني
+MenuStrings/ThirdPlace	الثالث
+MenuStrings/FourthPlace	الرابع
+MenuStrings/FifthPlace	الخامس
+MenuStrings/SixthPlace	السادس
+MenuStrings/SeventhPlace	السابع
+MenuStrings/EighthPlace	الثامن
+MenuStrings/MoonLayout1Name	القمر A
+MenuStrings/MoonLayout2Name	القمر B
+MenuStrings/ForestLayout1Name	الغابة A
+MenuStrings/ForestLayout2Name	الغابة B
+MenuStrings/Round	الجولة
+MenuStrings/WinBetFormat	اربح ×{0}
+MenuStrings/PlaceYourBets	ضع رهاناتك
+MenuStrings/RoundWinner	الفائز بالجولة
+MenuStrings/MatchWinner	الفائز بالمباراة
+MenuStrings/Paused	متوقف مؤقتًا
+MenuStrings/FormatConfirmBet	تأكيد ({0})
+MenuStrings/ItemGlossary	دليل الأدوات
+MenuStrings/ItemCrateDescription	ضع هذه الصناديق الصغيرة الرائعة عوائق يتعثر بها منافسوك! مثالية عندما تريد إيقاف المنافسة وتركهم خلفك. ويمكنك أيضًا استخدامها درعًا ضد الأدوات الأخرى إذا وضعتها في طريق الخطر.
+MenuStrings/ItemRemoteBombDescription	قنبلة لاصقة مدهشة بضغطتين!\n\nأولًا، ضع القنبلة حيث تريد، ثم اضغط الزر مرة أخرى لتفجيرها بأسرع انفجار يمكنك تخيله!
+MenuStrings/ItemGoldenHookDescription	خطاف آلي موجّه ذاتيًا!\n\nاستخدم هذه الأداة لسحب أقرب منافس في مجال الرؤية إلى الخلف بقوة نظام الحبال المتطور.
+MenuStrings/ItemFreezeRayDescription	قوة الجليد المرعبة الآن في راحة يدك!\n\nاستخدمها لتجميد كل ما في طريقها (يمكن توجيهها للخلف).
+MenuStrings/ItemInviciDrillDescription	آلة لا تُدمَّر بقوة علم السرعة!\n\nفعّل هذه القوة لتصبح منيعًا لفترة قصيرة وتكسب سرعة خيالية!
+MenuStrings/ItemRocketDescription	صواريخ موجّهة تتعقب أقرب منافس!\n\nاستخدمها في الأماكن المفتوحة لأنها تميل إلى الاصطدام بالجدران.
+MenuStrings/ItemFireballDescription	كرة جبارة من الصخور المنصهرة جاهزة لإشعال المنافسة!\n\nاستخدمها لتنظيف الطريق من العوائق والمتسابقين (يمكن توجيهها للخلف).
+MenuStrings/ItemShockwaveDescription	قوة السرعة القصوى مكثفة في نبضة طاقة واحدة!\n\nاستخدمها لدفع المنافسين والعوائق بعيدًا عنك. وقد تعيد إليهم أدواتهم أيضًا!
+MenuStrings/Objectives	الأهداف
+MenuStrings/ChooseRunner	اختر متسابقًا
+MenuStrings/ChangeRunner	غيّر المتسابق
+MenuStrings/Next Match	المباراة التالية
+MenuStrings/PlaygroundModeDescriptionRace	سابق المتسابقين الآخرين لترى من يصل إلى خط النهاية أولًا، على الطريقة الكلاسيكية!
+MenuStrings/PlaygroundModeDescriptionSky	احتمِ! السماء تتساقط، وكل أنواع المخاطر تتطاير على المضمار.
+MenuStrings/PlaygroundModeDescriptionCollectors	اجمعها كلها! اعبر المضمار ذهابًا وإيابًا واجمع الكنوز لتحقق أعلى نتيجة.
+MenuStrings/SelectedMode	الطور المختار
+MenuStrings/CustomExitGameWarning	أضف SpeedRunners إلى قائمة رغباتك قبل أن تغادر!
+MenuStrings/SteamFestDescription	تذكّر أن هذه النسخة التجريبية لا تمثل الشكل النهائي للعبة، فما زلنا نحسّن جوانب كثيرة من SpeedRunners 2 بناءً على ملاحظات المجتمع. أخبرنا برأيك عبر الاستبيان – يسعدنا أن نسمع منك!\n\nإذا كانت هذه أول مرة تلعب فيها SpeedRunners، ننصحك بإكمال درس قصير للتعرف على أزرار التحكم وأساسيات اللعب قبل الدخول في اللعب الجماعي.\n\nأعجبتك التجربة؟ أضف SpeedRunners 2 إلى قائمة رغباتك!\nحظًا موفقًا واستمتع!
+MenuStrings/PlaygroundModeRace	كلاسيكي
+MenuStrings/PlaygroundModeLapsRace	سباق لفات
+MenuStrings/PlaygroundModeCollectors	رالي صيد الرموز
+MenuStrings/PlaygroundModeHazardsRace	اندفاع السماء المتساقطة
+MenuStrings/ViewPlayersList	عرض قائمة اللاعبين
+MenuStrings/ViewGameRules	عرض قوانين اللعب
+MenuStrings/WaitingForPlayers	بانتظار اللاعبين
+MenuStrings/CelebrationExpression	ياي!
+MenuStrings/SteamFestTitle	مرحبًا بك في النسخة التجريبية من SpeedRunners 2!
+MenuStrings/DetailedBlastzone	منطقة انفجار مفصلة
+MenuStrings/WouldYouLikeToWishlist	هل تريد إضافة SpeedRunners 2 إلى قائمة رغباتك؟
+MenuStrings/MaybeLater	ربما لاحقًا
+MenuStrings/HudOnlyEmotes	إيماءات الواجهة فقط
+MenuStrings/Campaign	القصة
+MenuStrings/SalemCostume4	ساحرة
+MenuStrings/SalemCostume3	مبتدئة
+MenuStrings/SalemCostume2	متدربة
+MenuStrings/Acts	الفصول
+MenuStrings/ChangeDifficulty	غيّر الصعوبة
+MenuStrings/Salem	سيلم
+MenuStrings/SkullDuggery	سكل داغري
+MenuStrings/VampVidna	فيدنا
+MenuStrings/Crossplay	اللعب المشترك بين المنصات
+MenuStrings/ErrorMessageSwitchControllerDisconnected	انفصلت يد التحكم. أعد توصيلها للمتابعة.
+MenuStrings/Empty	فارغ
+MenuStrings/ClearBlocklist	مسح قائمة الحظر
+MenuStrings/ClearBlockListDescription	هل أنت متأكد من مسح قائمة الحظر؟
+MenuStrings/ClearBlockedList	مسح قائمة المحظورين
+MenuStrings/BlockedPlayerInMatch	لاعب محظور في هذه المباراة
+MenuStrings/BlockedPlayerInMatchDescription	انضم إلى مباراتك لاعب من قائمة الحظر لديك. هل تريد الخروج إلى الردهة؟
+MenuStrings/BlockPlayer	حظر اللاعب
+MenuStrings/BlockPlayerDescription	هل تريد تجنب اللعب مع {PLAYERNAME}؟
+MenuStrings/ReportPlayer	الإبلاغ عن اللاعب
+MenuStrings/ReportPlayerDescription	هل أنت متأكد من الإبلاغ عن {PLAYERNAME}؟
+MenuStrings/BlockPlayerCompleted	تم حظر {PLAYERNAME}!
+MenuStrings/ReportPlayerCompleted	تم الإبلاغ عن {PLAYERNAME}!
+MenuStrings/UnBlockPlayer	إلغاء حظر اللاعب
+MenuStrings/UnBlockPlayerDescription	هل تريد إلغاء حظر {PLAYERNAME}؟
+MenuStrings/UnBlockPlayerCompleted	تم إلغاء حظر {PLAYERNAME}!
+MenuStrings/KnockoutCPUs	أسقط الكمبيوتر
+MenuStrings/SkullCostume1	بدلة البطل
+MenuStrings/SalemCostume1	بدلة البطل
+MenuStrings/VidnaCostume1	بدلة البطل
+MenuStrings/PlatformLocalizationControllerDisconnected	انفصلت يد التحكم
+MenuStrings/PlatformLocalizationNSwitchControllerDisconnected	انفصلت يد التحكم. أعد توصيلها للمتابعة.
+MenuStrings/PlatformLocalizationPressAnyButton	اضغط أي زر
+MenuStrings/PlatformLocalizationItemRemoteBombDescription	قنبلة لاصقة مدهشة بضغطتين!\n\nأولًا، ضع القنبلة حيث تريد، ثم اضغط الزر مرة أخرى لتفجيرها بأسرع انفجار يمكنك تخيله!
+MenuStrings/CampaignNameAct1	الفصل 1 - طار فوق عش الدجاجة
+MenuStrings/CampaignNameAct2	الفصل 2 - سبيدرنر وقناع النار
+MenuStrings/CampaignNameAct3	الفصل 3 - الخطأ الكبير
+MenuStrings/CampaignNameAct1Ch1	الجزء 1 - الهروب من المستقبل
+MenuStrings/CampaignNameAct1Ch2	الجزء 2 - لعبة الدجاجة
+MenuStrings/CampaignNameAct1Ch3	معركة الزعيم - دبابة فالكون الخارقة
+MenuStrings/CampaignNameAct1Ch4	الجزء 4 - لقاء مقدّر
+MenuStrings/CampaignNameAct1Ch5	الجزء 5 - اصطفاف النجوم
+MenuStrings/CampaignNameAct2Ch1	الجزء 1 - البحث عن فالكون
+MenuStrings/CampaignNameAct2Ch2	الجزء 2 - عبر النار واللهب
+MenuStrings/CampaignNameAct2Ch3	الجزء 3 - تذكّر الأحد
+MenuStrings/CampaignNameAct2Ch4	معركة الزعيم - قناع روح ويكي ويكي
+MenuStrings/CampaignNameAct2Ch5	الجزء 5 - فوضى حارقة
+MenuStrings/CampaignNameAct2Ch6	الجزء 6 - رجل الضفدع
+MenuStrings/CampaignNameAct3Ch1	الجزء 1 - البطولة الجولة 1
+MenuStrings/CampaignNameAct3Ch2	الجزء 2 - في أي لحظة الآن…
+MenuStrings/CampaignNameAct3Ch3	الجزء 3 - ربما ليس هنا
+MenuStrings/CampaignNameAct3Ch4	الجزء 4 - السماء تتساقط
+MenuStrings/CampaignNameAct3Ch5	معركة الزعيم - الصحن الطائر الفائق للثنائي الرائع
+MenuStrings/CampaignNameAct3Ch6	الجزء 6 - سباق السرعة
+MenuStrings/TitleSalem1	مسحورة
+MenuStrings/TitleSalem2	99 روحًا
+MenuStrings/TitleSalem3	خطوة القطة
+MenuStrings/TitleSalem4	ساحرة غابة القطط
+MenuStrings/TitleSkull1	إل ماراكويا
+MenuStrings/TitleSkull2	ليلة المجرفة
+MenuStrings/TitleSkull3	نداء القبر
+MenuStrings/TitleSkull4	الهياكل في داخلنا
+MenuStrings/TitleVidna1	ظل السرعة
+MenuStrings/TitleVidna2	ابنة الليل
+MenuStrings/TitleVidna3	التضحية الحلوة
+MenuStrings/TitleVidna4	النعيم الأبدي
+MenuStrings/StarlightName	ستارلايت
+MenuStrings/StarlightCostume1	بدلة البطل
+MenuStrings/LightingWatchName	ساعة البرق
+MenuStrings/BlastersName	مدفع البلازما
+MenuStrings/ItemLightingWatchDescription	أعجوبة التقنية الحديثة هذه تتيح لك التنقل فورًا عبر المكان بسرعة الضوء! 8 اتجاهات فقط متاحة*
+MenuStrings/ItemBlastersDescription	افجّر المنافسة بنموذج مدفع البلازما المذهل هذا. سعة المخزن محدودة بعمر البطارية.
+MenuStrings/TitleStarlight1	قوة الخلق
+MenuStrings/TitleStarlight2	خبيرة الأسلحة
+MenuStrings/TitleStarlight3	ذهبية
+MenuStrings/TitleStarlight4	القائدة العليا
+MenuStrings/StarlightCostume2	طالبة عسكرية
+MenuStrings/StarlightCostume3	جندية
+MenuStrings/StarlightCostume4	نقيبة
+MenuStrings/StarlightCostume5	ملازمة
+MenuStrings/StarlightCostume6	أميرال
+MenuStrings/StarlightCostume7	جنرال النجوم
+MenuStrings/StarlightCostume8	القائدة العليا
+MenuStrings/SalemCostume5	كاهنة
+MenuStrings/SalemCostume6	عرّافة
+MenuStrings/SalemCostume7	مشعوذة
+MenuStrings/SalemCostume8	ساحرة القطط
+MenuStrings/SkullCostume2	الترقوة
+MenuStrings/SkullCostume3	الظنبوب
+MenuStrings/SkullCostume7	عظام الرسغ
+MenuStrings/SkullCostume6	عظم الفخذ
+MenuStrings/SkullCostume4	عظم القص
+MenuStrings/SkullCostume5	الفقرات
+MenuStrings/SkullCostume8	الجمجمة
+MenuStrings/FileName	ملفات سرية للغاية
+MenuStrings/InfographicsName	ملفات شيرلوك السرية
+MenuStrings/InfographicsNameAlt	ملفات جيل السرية
+MenuStrings/RedZoneStageName	المنطقة الحمراء
+MenuStrings/DemoTutorialIn	العب النسخة التجريبية
+MenuStrings/DemoTutorialOut	اخرج من النسخة التجريبية
+MenuStrings/AlertWrongDirection	ارجع!
+MenuStrings/Skip all	تخطَّ الكل
+MenuStrings/TitleDropAct1	في مكان ما... على سطح القمر...
+MenuStrings/TitleDropAct2	بين أشجار الصنوبر الشاهقة في القمم السريعة...
+MenuStrings/TitleDropAct3	لاحقًا... في البطولة...
+MenuStrings/SubmitReport	إرسال البلاغ
+MenuStrings/Title	العنوان
+MenuStrings/Submit	إرسال
+MenuStrings/ContactEmail	بريد التواصل
+MenuStrings/ReportDisclaimer	بإرسال هذا البلاغ، سنرفق تلقائيًا ملف الحفظ الحالي وسجلات النظام. تُستخدم هذه المعلومات فقط لتتبع المشكلة وإصلاحها.\nتجنّب كتابة أي معلومات شخصية أو حساسة في الوصف. بالضغط على "إرسال" توافق على تقديم هذه البيانات طوعًا لمساعدتنا في التحسين، ورغم أننا لا نستطيع الرد على كل بلاغ شخصيًا، فنحن نستمع بالتأكيد. شكرًا لمساعدتك في تحسين اللعبة!
+MenuStrings/Required	مطلوب
+MenuStrings/Description	الوصف
+MenuStrings/Feedback	ملاحظات
+MenuStrings/BugReport	الإبلاغ عن خطأ
+MenuStrings/FalconChickenTankName	دبابة فالكون الدجاجية
+MenuStrings/WikiWikiSpiritMaskName	قناع روح ويكي ويكي
+MenuStrings/TheWonderfulTwosHyperUFOName	الصحن الطائر الفائق للثنائي الرائع
+MenuStrings/NewPersonalBest	أفضل أداء شخصي جديد!
+MenuStrings/RecentPlayers	اللاعبون مؤخرًا
+MenuStrings/You	أنت
+MenuStrings/CPUs	الكمبيوتر
+MenuStrings/Difficulty	الصعوبة
+MenuStrings/CPUsNone	بلا
+MenuStrings/CPUsFill	ملء الفراغات
+MenuStrings/ControllerDisconnected	انفصلت يد التحكم
+MenuStrings/ClearBlocked List	مسح قائمة المحظورين
+MenuStrings/ItemList	قائمة الأدوات
+MenuStrings/ResizeTutorialVideo	تغيير حجم فيديو الشرح
+MenuStrings/PS5ControllerDisconnect	انفصلت يد تحكم DualSense® اللاسلكية
+MenuStrings/ControlProfileTip	تلميح: اذهب إلى الإعدادات لإنشاء ملفات التحكم أو إدارتها.
+MenuStrings/Accept	قبول
+MenuStrings/Local	محلي
+MenuStrings/Autosave	حفظ تلقائي
+MenuStrings/AutosaveDisclaimer	تحفظ هذه اللعبة البيانات تلقائيًا في نقاط معينة.\nلا تغلق اللعبة أثناء ظهور هذه الأيقونة.
+MenuStrings/Locked	مقفل
+MenuStrings/Decline	رفض
+MenuStrings/ReportBugType	نوع البلاغ
+MenuStrings/InputProfileGeneral	اضبط ملفات تعيين الأزرار
+MenuStrings/InputProfileNewName	سمِّ ملفك
+MenuStrings/InputProfileSelectEdit	اختر الملف الذي تريد تعديله
+MenuStrings/InputProfileEditKeys	خصّص تعيين الأزرار لهذا الملف
+MenuStrings/InputProfileChangeNameButton	تغيير الاسم
+MenuStrings/InputProfileEditButton	تعديل الملف
+MenuStrings/InputProfileNewInput	زر جديد
+MenuStrings/InputProfileActive	اختر ملف تعيين الأزرار النشط
+MenuStrings/AchievementName1	مرحبًا بك في نيو راش سيتي
+MenuStrings/AchievementDescription1	أكمل الدرس الأساسي
+MenuStrings/AchievementName2	جاهز للحركة
+MenuStrings/AchievementDescription2	أكمل جميع الدروس المتقدمة
+MenuStrings/AchievementName3	بدايات متواضعة
+MenuStrings/AchievementDescription3	افز بمباراة لأول مرة
+MenuStrings/AchievementName4	مواطن عالمي
+MenuStrings/AchievementDescription4	العب مباراة سريعة لأول مرة
+MenuStrings/AchievementName5	إلى القمة
+MenuStrings/AchievementDescription5	العب مباراة تصنيفية لأول مرة
+MenuStrings/AchievementName6	متسابق عالمي
+MenuStrings/AchievementDescription6	افز بمباراة أونلاين لأول مرة
+MenuStrings/AchievementName7	أسرع متسابق
+MenuStrings/AchievementDescription7	حقق السرعة الفائقة 10 مرات
+MenuStrings/AchievementName8	ابتعد عن طريقي
+MenuStrings/AchievementDescription8	اصطدم بـ 10 خصوم
+MenuStrings/AchievementName9	الأرض حمم
+MenuStrings/AchievementDescription9	ابقَ في الهواء 30 ثانية
+MenuStrings/AchievementName10	كما تدين تُدان
+MenuStrings/AchievementDescription10	أصب خصمًا بالأداة نفسها التي أصابك بها 3 مرات
+MenuStrings/AchievementName11	متسابقان وصاروخ واحد
+MenuStrings/AchievementDescription11	أصب خصمين بالأداة نفسها
+MenuStrings/AchievementName12	المدينة لا تتسع لنا
+MenuStrings/AchievementDescription12	أصب خصمين بالأداة نفسها 10 مرات
+MenuStrings/AchievementName13	ضربة ثلاثية
+MenuStrings/AchievementDescription13	أصب 3 خصوم بالأداة نفسها
+MenuStrings/AchievementName14	صفّهم في طابور
+MenuStrings/AchievementDescription14	أصب 3 خصوم بالأداة نفسها 5 مرات
+MenuStrings/AchievementName15	تجمّد!
+MenuStrings/AchievementDescription15	جمّد 5 خصوم
+MenuStrings/AchievementName16	كان حادثًا
+MenuStrings/AchievementDescription16	أصب نفسك بأداتك 5 مرات
+MenuStrings/AchievementName17	تعال إلى هنا
+MenuStrings/AchievementDescription17	اسحب خصمًا بالخطاف الذهبي
+MenuStrings/AchievementName18	حفنة من المتسابقين
+MenuStrings/AchievementDescription18	اسحب خصمًا بالخطاف الذهبي 10 مرات
+MenuStrings/AchievementName19	ليس هذه المرة
+MenuStrings/AchievementDescription19	اصدّ أداة بصندوق
+MenuStrings/AchievementName20	متوقَّع!
+MenuStrings/AchievementDescription20	اصدّ أداة بصندوق 5 مرات
+MenuStrings/AchievementName21	أخطأت!
+MenuStrings/AchievementDescription21	تفادَ الخطاف الذهبي
+MenuStrings/AchievementName22	أنا بارع جدًا
+MenuStrings/AchievementDescription22	تفادَ الخطاف الذهبي 5 مرات
+MenuStrings/AchievementName23	ما زلت أتنفس
+MenuStrings/AchievementDescription23	ابقَ قرب النار وانجُ بأعجوبة
+MenuStrings/AchievementName24	مال سهل!
+MenuStrings/AchievementDescription24	افز بمباراة ضد 3 روبوتات على السهل
+MenuStrings/AchievementName25	المتوسط المثالي
+MenuStrings/AchievementDescription25	افز بمباراة ضد 3 روبوتات على العادي
+MenuStrings/AchievementName26	الأمور تخرج عن السيطرة
+MenuStrings/AchievementDescription26	افز بمباراة ضد 3 روبوتات على الصعب
+MenuStrings/AchievementName27	أصبحت محترفًا
+MenuStrings/AchievementDescription27	افز بمباراة ضد 3 روبوتات على الظالم
+MenuStrings/AchievementName28	تذكرة مجانية إلى اللامكان
+MenuStrings/AchievementDescription28	إنه سر على الجميع. اكتشف أسرار المترو
+MenuStrings/AchievementName29	حرف S يدل على المكان
+MenuStrings/AchievementDescription29	إنه سر على الجميع. اكتشف أسرار SS Royale
+MenuStrings/AchievementName30	الرويال فلاش
+MenuStrings/AchievementDescription30	إنه سر على الجميع. اكتشف أسرار الكازينو
+MenuStrings/AchievementName31	سرقة المتحف
+MenuStrings/AchievementDescription31	إنه سر على الجميع. اكتشف أسرار المتحف
+MenuStrings/AchievementName32	متسابقون بلاتينيون
+MenuStrings/AchievementDescription32	احصل على جميع الكؤوس
+MenuStrings/EnterNewButtonSwitch	اضغط الزر الجديد
+MenuStrings/PressAnyButtonSwitch	اضغط أي زر
+MenuStrings/Rewards	المكافآت
+MenuStrings/ClaimAll	استلم الكل
+MenuStrings/LobbyUnavailableCrossplay	الردهة غير متاحة، اللعب المشترك بين المنصات غير مفعّل.
+MenuStrings/ErrorMessageCrossplay	عذرًا، أنت ممنوع حاليًا من اللعب مع لاعبين من منصات أخرى.
+MenuStrings/EnableCrossplayConfirmation	هل تريد تفعيل اللعب المشترك بين المنصات؟
+MenuStrings/ActivityMainStory	القصة الرئيسية
+MenuStrings/ActivityOnlineMatch	مباراة أونلاين
+MenuStrings/ActivityTournament	البطولة
+MenuStrings/ActivityLocalMatch	مباراة محلية
+MenuStrings/ActivityRankedMatch	مباراة تصنيفية
+MenuStrings/Activity8PlayersMatch	مباراة 8 لاعبين
+MenuStrings/ActivityPlayground	ساحة اللعب
+MenuStrings/ActivityCustomMatch	مباراة مخصصة
+MenuStrings/MaximumOfCPUs	حد أقصى {0} كمبيوتر
+MenuStrings/RunnersReady	المتسابقون جاهزون
+MenuStrings/LobbySizeVariant1	حجم الردهة (مع الكمبيوتر)
+MenuStrings/LobbySizeVariant2	حجم الردهة
+MenuStrings/MaxPlayersVariant1	أقصى عدد لاعبين (مع الكمبيوتر)
+MenuStrings/MaxPlayersVariant2	أقصى عدد متسابقين (مع الكمبيوتر)
+MenuStrings/Runners	المتسابقون
+MenuStrings/Participants	المشاركون
+MenuStrings/WithCPU	مع الكمبيوتر
+MenuStrings/HUDOnlySettingsOption	الواجهة فقط
+MenuStrings/OutlineColorSettingsOption	لون الحدود
+MenuStrings/PlayerColorOption	لون اللاعب
+MenuStrings/MaxContrastOption	أقصى تباين
+MenuStrings/OnlineOutlineSettingsOption	الحدود أونلاين
+MenuStrings/AllPlayersOption	كل اللاعبين
+MenuStrings/OnlyMeOption	أنا فقط
+MenuStrings/EnabledOption	مفعّل
+MenuStrings/DisabledOption	معطّل
+MenuStrings/OpponentsOutlineOption	حدود الخصوم
+MenuStrings/ShowdownModeName	المواجهة (مباراة 1 ضد 1 حامية)
+MenuStrings/ClashModeName	الصدام (الكل ضد الكل)
+MenuStrings/Ranked1v1ModeName	تصنيفية 1 ضد 1
+MenuStrings/RankedFFAModeName	تصنيفية الكل ضد الكل
+MenuStrings/Ranked1v1MatchDescription	نافس متسابقًا آخر وحدك في المباراة المطلقة من أجل المجد!
+MenuStrings/PlayerHUDOption	واجهة اللاعب
+MenuStrings/PlayerHUDColorOption	لون واجهة اللاعب
+MenuStrings/LobbyHostDoesntAllowCrossplay	عذرًا، مضيف الردهة لا يسمح باللعب المشترك بين المنصات
+MenuStrings/GameMode1	سباق كلاسيكي
+MenuStrings/GameMode2	معركة الزعيم
+MenuStrings/GameMode3	غرفة الهروب
+MenuStrings/GameMode4	سباق ضد الوقت
+MenuStrings/Act1	الفصل 1
+MenuStrings/Act2	الفصل 2
+MenuStrings/Act3	الفصل 3
+MenuStrings/Act	الفصل
+MenuStrings/All	الكل
+MenuStrings/LocalPlayers	اللاعبون المحليون
+MenuStrings/OpponentsWithCPU	الخصوم (مع الكمبيوتر)
+MenuStrings/ZoneWarning1	تحذير منطقة الموت
+MenuStrings/ZoneWarning2	تحذير منطقة الانفجار
+MenuStrings/ZoneWarning3	تحذير منطقة الإسقاط
+MenuStrings/Rank	التصنيف
+MenuStrings/League	الدوري
+MenuStrings/MyLeague	دوريي
+MenuStrings/Friends	الأصدقاء
+MenuStrings/World	العالم
+MenuStrings/MyRank	تصنيفي
+MenuStrings/Points	النقاط
+MenuStrings/Leaderboard	لوحة الصدارة
+MenuStrings/LeaderboardDescription	اكتشف الأسرع بين أصدقائك واللاعبين حول العالم.
+MenuStrings/TopPosition	أفضل {0}
+MenuStrings/Up	أعلى
+MenuStrings/Down	أسفل
+MenuStrings/Hold	استمر بالضغط
+MenuStrings/Press	اضغط
+MenuStrings/Repeatedly	بشكل متكرر
+MenuStrings/PressRepeatedly	اضغط بشكل متكرر
+MenuStrings/Sort	ترتيب
+MenuStrings/MyPosition	مركزي
+MenuStrings/OutlineType	نوع الحدود
+MenuStrings/RankedPenalization	ستُعاقب إذا غادرت مباراة جارية:
+MenuStrings/RankXP	خبرة التصنيف
+MenuStrings/RankXPLose	ستخسر {0} من خبرة التصنيف
+MenuStrings/RankMatchmakingBan	ستُمنع من المباريات التصنيفية لمدة {0} دقيقة
+MenuStrings/RocketDescriptionPS5	للصواريخ زر سري مخفي تحت الزعانف. تعلّم استخدام الصواريخ بطريقة بديلة.
+MenuStrings/PressAnyButtonPS5	اضغط أي زر
+MenuStrings/PlatformLocalizationPressAnyButtonPS5	اضغط أي زر
+MenuStrings/ItemRemoteBombDescriptionPS5	قنبلة لاصقة مدهشة بضغطتين!\n\nأولًا، ضع القنبلة حيث تريد، ثم اضغط الزر مرة أخرى لتفجيرها بأسرع انفجار يمكنك تخيله!
+MenuStrings/PlatformLocalizationItemRemoteBombDescriptionPS5	قنبلة لاصقة مدهشة بضغطتين!\n\nأولًا، ضع القنبلة حيث تريد، ثم اضغط الزر مرة أخرى لتفجيرها بأسرع انفجار يمكنك تخيله!
+MenuStrings/EnterNewButtonPS5	اضغط الزر الجديد
+MenuStrings/ExperienceGainedFormat	{0} خبرة
+MenuStrings/AddedExperienceFormat	+{0} خبرة (×{1})

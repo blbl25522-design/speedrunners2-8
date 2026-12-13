@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>SpeedRunnersArabic</AssemblyName></PropertyGroup>
+  <ItemGroup><EmbeddedResource Include="ar.tsv" LogicalName="ar.tsv" /></ItemGroup>
+</Project>
